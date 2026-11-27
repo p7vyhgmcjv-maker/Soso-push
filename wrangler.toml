@@ -1,0 +1,11 @@
+name = "soso-push"
+main = "worker.js"
+compatibility_date = "2026-05-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "soso-push"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
